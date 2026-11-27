@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stationeryshopnearme.pages.dev/sitemap.xml
