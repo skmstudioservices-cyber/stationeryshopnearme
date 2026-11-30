@@ -1,0 +1,69 @@
+{
+  "origin": "https://stationeryshopnearme.pages.dev",
+  "siteName": "Stationery Shops Near Me",
+  "slug": "stationery-and-school-supplies-buying-guide",
+  "categoryLabel": "stationery shop",
+  "kicker": "Stationery and supplies guide",
+  "title": "Stationery Shops Near Me: School, Office, Art and Printing Supplies Checklist",
+  "description": "Choose a nearby stationery shop for school, office, art or printing needs. Compare paper sizes, supplies, print services and bulk orders before visiting.",
+  "intro": "The closest stationery shop may not stock the exact paper size, notebook ruling, art material or printer consumable you need. Prepare a short list and ask about brand, quantity, size and return policy before travelling, especially for large school or office orders.",
+  "guideCardTitle": "Stationery guide: school lists, office supplies and printing",
+  "guideCardDescription": "Prepare a shopping list and check stock, paper sizes, print services and bulk-order terms.",
+  "sections": [
+    {
+      "heading": "Organise the list by use",
+      "body": "Separate school supplies, office consumables, art materials and printing requirements. For school purchases, use the institution's list and confirm grade-specific notebooks, sizes and ruling. For office use, note paper weight, binding style, pen type and printer model. For art projects, list the medium and surface so the shop can suggest compatible materials.",
+      "points": [
+        "Write down notebook size, ruling and page count rather than just 'notebook'.",
+        "Record printer model and cartridge code before buying ink or toner.",
+        "For art supplies, note whether you need watercolour, acrylic, oil or drawing materials.",
+        "Ask whether the exact brand or an equivalent substitute is in stock."
+      ]
+    },
+    {
+      "heading": "Compare paper, printing and finishing details",
+      "body": "Paper is sold in different sizes, weights and finishes. A4 and A3 are common office sizes, while specialist projects may need larger sheets, card stock or photo paper. For printing, ask whether the shop offers black-and-white or colour output, single- or double-sided printing, binding, lamination and file transfer options. Confirm the rate and expected completion time before sending sensitive files.",
+      "points": [
+        "Specify paper size, GSM or paper weight, colour and quantity.",
+        "Check print layout and page count before authorising a large job.",
+        "Ask how digital files are transferred and deleted after printing.",
+        "Check whether binding, spiral, lamination or trimming is available."
+      ]
+    },
+    {
+      "heading": "Buy durable supplies without overbuying",
+      "body": "For frequently used items, compare refill availability, warranty where relevant and pack sizes. Buying a larger pack can reduce unit cost, but only if it will be used before it degrades or becomes obsolete. Keep invoices for calculators, electronic accessories and branded products, and check return terms for opened consumables.",
+      "points": [
+        "Compare per-piece or per-sheet cost, not just pack price.",
+        "Check expiry or storage information for glue, markers and correction fluids.",
+        "Ask about bulk rates for schools, offices or project work.",
+        "Keep a photo of the list to avoid duplicate purchases."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I check before buying printer ink or toner?",
+      "a": "Confirm the printer model and exact cartridge number. Similar-looking cartridges are not necessarily compatible; ask about original, compatible and refill options plus the return policy."
+    },
+    {
+      "q": "What does GSM mean on paper?",
+      "a": "GSM means grams per square metre and describes paper weight. It is one factor in thickness and stiffness, but finish and printer compatibility also matter."
+    },
+    {
+      "q": "Can a stationery shop print and bind documents?",
+      "a": "Many shops offer photocopying, printing, lamination or binding, but services differ. Confirm file format, paper size, cost and turnaround time."
+    },
+    {
+      "q": "How do I prepare a school stationery list?",
+      "a": "Follow the school's current list and note notebook size, ruling, quantity and subject. Confirm any specific brands or materials before buying in bulk."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bureau of Indian Standards",
+      "url": "https://www.bis.gov.in/",
+      "note": "Product standards information where relevant to stationery and office products."
+    }
+  ]
+}
