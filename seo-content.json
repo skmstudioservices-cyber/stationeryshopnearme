@@ -65,5 +65,66 @@
       "url": "https://www.bis.gov.in/",
       "note": "Product standards information where relevant to stationery and office products."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "stationery-school-office-supplies-and-bulk-order-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "stationery shop",
+      "title": "School and Office Stationery Checklist: Paper Sizes, Supplies and Bulk Orders",
+      "description": "Plan a stationery purchase with checks for paper sizes, notebook formats, writing tools, school lists, bulk pricing and returns.",
+      "intro": "A stationery-shop listing helps you find a supplier, but it does not confirm stock, paper sizes or current prices. Bring the school or office list, check the specifications and compare pack quantities before buying.",
+      "sections": [
+        {
+          "heading": "Match products to the required specification",
+          "body": "School and office lists may specify paper size, ruling, GSM, binding, colour or a particular writing instrument. Check the label rather than relying on product appearance. For printer paper, confirm the required size and weight; for notebooks, compare page count, ruling and binding.",
+          "points": [
+            "Bring the exact school or office stationery list.",
+            "Check paper size, ruling, page count and product specifications.",
+            "Confirm printer-paper size and weight before buying in bulk."
+          ]
+        },
+        {
+          "heading": "Compare pack size and total cost",
+          "body": "Prices can be quoted per piece, set, packet or carton, making direct comparison difficult. Check the unit count and whether accessories are included. For bulk orders, ask about delivery, substitutions and whether the shop can reserve the required quantity.",
+          "points": [
+            "Compare unit price and pack quantity, not only sticker price.",
+            "Confirm whether listed prices include all items in a set.",
+            "Ask about bulk availability and delivery terms."
+          ]
+        },
+        {
+          "heading": "Check quality and keep the purchase record",
+          "body": "Inspect paper edges, binding, packaging and whether writing tools are sealed and usable. Ask about exchanges for unopened packs and keep the receipt, especially for school or office reimbursement. Avoid purchasing more than needed when product specifications may change.",
+          "points": [
+            "Inspect notebooks, paper and packaged supplies before paying.",
+            "Ask about exchange conditions for unopened goods.",
+            "Keep the receipt for reimbursement or bulk-order issues."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I choose the correct notebook for a school list?",
+          "a": "Check the required size, ruling, page count and binding stated by the school rather than relying only on the notebook's appearance."
+        },
+        {
+          "q": "Is bulk stationery always cheaper?",
+          "a": "Not necessarily. Compare unit price, quantity, quality and delivery or replacement conditions."
+        },
+        {
+          "q": "Can a stationery-shop listing confirm stock?",
+          "a": "No. Call the shop with the exact brand, size or specification before making a special trip."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Indian Standards",
+          "url": "https://www.bis.gov.in/",
+          "note": "Product standards information where relevant to stationery and office products."
+        }
+      ]
+    }
   ]
 }
